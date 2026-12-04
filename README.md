@@ -28,6 +28,7 @@
 - **[CoinGecko Privacy Coins List](https://www.coingecko.com/en/categories/privacy-coins)** - A list of privacy-focused cryptocurrencies with market data.
 - **[What Are Privacy Coins?](https://www.investopedia.com/terms/p/privacy-coins.asp)** - An overview of privacy coins and their features.
 - **[Messari Privacy Coin Analysis](https://messari.io/screener/privacy-coins)** - Insights and analysis of various privacy coins.
+- **[XMRList](https://xmrlist.com/)** - A hand-reviewed directory of businesses and services that accept Monero (XMR), with KYC policy and Tor details per listing.
 
 ## Popular Privacy Coins
 
